@@ -1,0 +1,11 @@
+---
+interface Props {
+  name: string;
+  url: string;
+}
+const { name, url } = Astro.props;
+const parsed = URL.canParse(url) ? new URL(url) : null;
+const placeholder = parsed && /(^|\.)example\.(org|com|net)$|\.invalid$/i.test(parsed.hostname);
+const link = parsed && ['https:', 'http:'].includes(parsed.protocol) && !placeholder;
+---
+{link ? <a href={url}>{name}</a> : <span>{name} · {placeholder ? 'illustrative source' : 'source link unavailable'}</span>}

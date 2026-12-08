@@ -95,7 +95,8 @@ check('renderReport prints a readable summary, not JSON', () => {
   const out = renderReport(projects);
   assert.ok(out.includes('site-atlas — ercot large-load queue'));
   assert.ok(out.includes('biggest gap:'));
-  assert.ok(out.includes('low-confidence'));
+  assert.ok(out.includes('synthetic project examples'));
+  assert.ok(out.includes('965MW of 2610MW announced (37%) is the gap left by score weighting.'));
   // a JSON dump would contain these structural characters at the start
   assert.ok(!out.trimStart().startsWith('['));
   assert.ok(!out.trimStart().startsWith('{'));

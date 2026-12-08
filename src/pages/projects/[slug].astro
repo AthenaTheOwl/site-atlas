@@ -1,6 +1,7 @@
 ---
 import Base from '../../layouts/Base.astro';
 import ConfidenceBadge from '../../components/ConfidenceBadge.astro';
+import SourceCitation from '../../components/SourceCitation.astro';
 import EvidenceCard from '../../components/EvidenceCard.astro';
 import { loadProjects } from '../../lib/load-projects';
 
@@ -17,6 +18,7 @@ const statusLabel = project.status.replace('_', ' ');
 <Base title={`${project.name} — siteatlas`}>
   <p class="muted"><a href="/">back to index</a></p>
   <h1>{project.name}</h1>
+  <p>synthetic project in the ercot demonstration dataset.</p>
   <p class="muted">
     {project.county} county, {project.state}
     · {project.nameplate_mw} mw nameplate
@@ -42,7 +44,7 @@ const statusLabel = project.status.replace('_', ' ');
   ) : (
     <ul>
       {project.citations.map((c) => (
-        <li><a href={c.source_url}>{c.source_name}</a></li>
+        <li><SourceCitation name={c.source_name} url={c.source_url} /></li>
       ))}
     </ul>
   )}

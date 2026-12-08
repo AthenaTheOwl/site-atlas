@@ -1,8 +1,8 @@
 # site-atlas
 
-Five ERCOT projects announce 2,610 megawatts. The confidence scores back 1,645. The
-other 965 — 37% of the headline — sit on the public record as something closer to
-rumor than load. site-atlas puts each one on a page anyone can read.
+Five synthetic ERCOT projects total 2,610 MW of nameplate capacity. Weighting
+each project's MW by its evidence score gives 1,645 MW. Open a project to see
+how an example permit, order or queue record contributes to the case.
 
 ## What it does
 
@@ -26,28 +26,28 @@ all fail the gate. The site is allowed to be exact and not allowed to editoriali
 No-arg, read-only, offline. `npm run build` produces the visual atlas under
 `dist/` (open `dist/index.html`): the project list, per-project evidence pages,
 and the methodology page. For a terminal-only answer, `npm run report` reads the
-committed ERCOT fixture and ranks projects by uncertain MW — announced nameplate
-minus the confidence-weighted likely figure:
+committed ERCOT fixture and ranks projects by the gap in MW — announced nameplate
+minus the score-weighted figure:
 
 ```
 $ npm run report
 
-site-atlas — ercot large-load queue, announced vs likely MW
-5 project(s), ranked by uncertain MW (announced minus confidence-weighted likely)
+site-atlas — ercot large-load queue, synthetic project examples
+5 project(s), ranked by the gap between announced and score-weighted MW
 
-project                     county       announced   likely  uncertain   conf  band
+project                     county       announced weighted        gap   conf  band
 Caddo Fork Energy Park      Bowie            720MW    317MW      403MW     44  amber
 Bluestem Bend Hyperscale    Hood             350MW     77MW      273MW     22  red
 ...
-biggest gap: Caddo Fork Energy Park in Bowie county, TX — 720MW announced but only
-317MW likely at confidence 44/100 (2 evidence row(s), amber band).
-across the queue, 965MW of 2610MW announced (37%) is still low-confidence.
+biggest gap: Caddo Fork Energy Park in Bowie county, TX — 720MW announced,
+317MW score-weighted at 44/100 (2 evidence row(s), amber band).
+across the fixture, 965MW of 2610MW announced (37%) is the gap left by score weighting.
 ```
 
-A lot of announced queue capacity is thinly sourced. The report ranks projects by
-how much of their announced MW the confidence score does not yet support, so a
-reader sees which announcements are on the public record and which are still closer
-to rumor.
+A score of 44 on Caddo Fork’s 720 MW gives 317 score-weighted MW. This
+arithmetic indexes the strength of the fixture evidence. A probability of
+energization would need calibration against completed and withdrawn projects.
+The placeholder citations are labeled on each project page.
 
 ## live demo
 

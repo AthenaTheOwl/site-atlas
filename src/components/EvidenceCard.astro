@@ -1,4 +1,6 @@
 ---
+import SourceCitation from "./SourceCitation.astro";
+
 interface Props {
   item: {
     type: string;
@@ -16,6 +18,6 @@ const { item } = Astro.props;
     <strong>{item.title}</strong>
   </p>
   <p class="muted">
-    source: <a href={item.source_url}>{item.source_name}</a> · retrieved {item.retrieved_on}
+    source: <SourceCitation name={item.source_name} url={item.source_url} /> · fixture date {item.retrieved_on}
   </p>
 </article>

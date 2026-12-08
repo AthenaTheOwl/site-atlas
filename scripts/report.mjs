@@ -79,9 +79,9 @@ export function renderReport(projects) {
   const { rows, totals } = buildReport(projects);
   const lines = [];
 
-  lines.push('site-atlas — ercot large-load queue, announced vs likely MW');
+  lines.push('site-atlas — ercot large-load queue, synthetic project examples');
   lines.push(
-    `${rows.length} project(s), ranked by uncertain MW (announced minus confidence-weighted likely)`
+    `${rows.length} project(s), ranked by the gap between announced and score-weighted MW`
   );
   lines.push('');
 
@@ -89,8 +89,8 @@ export function renderReport(projects) {
     pad('project', 28) +
     pad('county', 11) +
     padStart('announced', 11) +
-    padStart('likely', 9) +
-    padStart('uncertain', 11) +
+    padStart('weighted', 9) +
+    padStart('gap', 11) +
     padStart('conf', 7) +
     '  ' +
     pad('band', 7) +
@@ -129,12 +129,12 @@ export function renderReport(projects) {
       : 0;
   lines.push(
     `biggest gap: ${top.name} in ${top.county} county, ${top.state} — ` +
-      `${top.nameplate}MW announced but only ${top.likely}MW likely at confidence ` +
+      `${top.nameplate}MW announced, ${top.likely}MW score-weighted at ` +
       `${top.confidence}/100 (${top.evidence} evidence row(s), ${top.band} band).`
   );
   lines.push(
-    `across the queue, ${totals.uncertain}MW of ${totals.nameplate}MW announced ` +
-      `(${pct}%) is still low-confidence.`
+    `across the fixture, ${totals.uncertain}MW of ${totals.nameplate}MW announced ` +
+      `(${pct}%) is the gap left by score weighting.`
   );
 
   return lines.join('\n');

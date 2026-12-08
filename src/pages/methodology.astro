@@ -26,14 +26,21 @@ import Base from '../layouts/Base.astro';
     <li><strong>news:</strong> trade or local press coverage with a checkable byline.</li>
   </ul>
 
+  <h2>how to read the megawatts</h2>
+  <p>
+    the terminal report multiplies each project's whole-mw nameplate by its
+    confidence score divided by 100. a 720 mw project scored 44 gives 317
+    score-weighted mw after rounding. the 403 mw difference is an arithmetic
+    gap. estimating the probability of energization would require comparing
+    earlier scores with observed project outcomes.
+  </p>
+
   <h2>data source</h2>
   <p>
-    v0.1 ships a committed synthetic fixture at
-    <code>src/data/ercot.fixture.json</code>. v0.2 swaps in a symlink to
-    a real upstream export by changing one constant in
-    <code>astro.config.mjs</code>. the typed loader at
-    <code>src/lib/load-projects.ts</code> fails the build on schema
-    drift, naming the offending slug and field.
+    the five project names, records and source references in
+    <code>src/data/ercot.fixture.json</code> are synthetic. citations marked
+    “illustrative source” identify the kind of document an actual project
+    would need.
   </p>
 
   <h2>voice charter</h2>
