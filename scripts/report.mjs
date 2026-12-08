@@ -154,7 +154,11 @@ function main() {
   }
   let out;
   try {
-    out = renderReport(projects);
+    const record = JSON.parse(readFileSync(resolve(projectRoot, 'src/data/public-records.json'), 'utf8'));
+    const sections = record.records.map(({ title, observation, scope, sources }) =>
+      [title, observation, scope, ...sources.map(({ label, url }) => `${label}: ${url}`)].join('\n')
+    );
+    out = [`Texas large loads | public records reviewed ${record.reviewed_on}`, ...sections, renderReport(projects)].join('\n\n');
   } catch (err) {
     console.error(`report: ${err.message}`);
     process.exit(1);

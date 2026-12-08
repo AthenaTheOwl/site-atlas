@@ -1,0 +1,22 @@
+{
+  "reviewed_on": "2026-12-08",
+  "records": [
+    {
+      "title": "One Childress phase reached Microsoft",
+      "observation": "Microsoft accepted IREN's first 50 MW of IT capacity at Childress in August. IREN's November 5 results placed the other three 50 MW phases in late-stage construction. The disclosed handover accounts for 50 of the planned 200 MW of IT capacity.",
+      "scope": "IT capacity describes the equipment a hall can support. The handover gives no measured reading of electricity drawn from the grid.",
+      "sources": [
+        {"label": "IREN's August handover and phase sizes", "url": "https://www.sec.gov/Archives/edgar/data/1878848/000114036126032638/ef20080141_ex99-1.htm"},
+        {"label": "IREN's November construction update", "url": "https://www.sec.gov/Archives/edgar/data/1878848/000187884826000065/irenreportsq1-fy27result.htm"}
+      ]
+    },
+    {
+      "title": "177 GW appeared in responses to the statewide survey",
+      "observation": "ERCOT reported on November 5 that 433 of 465 requests received responses. Respondents represented about 177 GW, or 97% of the requested interconnection capacity covered by the survey. ERCOT targeted December 10 for its final report.",
+      "scope": "The 177 GW measures requests represented in the preliminary survey. It supplies neither an in-service total nor a project-level match to Childress.",
+      "sources": [
+        {"label": "ERCOT's preliminary Community Impact RFI, page 2", "url": "https://www.ercot.com/files/docs/2026/11/05/Community-Impact-RFI-PUC-Update.pdf#page=2"}
+      ]
+    }
+  ]
+}

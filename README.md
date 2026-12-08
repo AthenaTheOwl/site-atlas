@@ -1,6 +1,8 @@
 # site-atlas
 
-Five synthetic ERCOT projects total 2,610 MW of nameplate capacity. Weighting
+Microsoft accepted a 50 MW IT hall at Childress in August. IREN still described the other three phases as under construction on November 5. Statewide, ERCOT's survey covered roughly 177 GW of requests. The site and terminal report put the handover and survey side by side, with the dates, units and source documents for each. [IREN handover](https://www.sec.gov/Archives/edgar/data/1878848/000114036126032638/ef20080141_ex99-1.htm) · [IREN November update](https://www.sec.gov/Archives/edgar/data/1878848/000187884826000065/irenreportsq1-fy27result.htm) · [ERCOT survey](https://www.ercot.com/files/docs/2026/11/05/Community-Impact-RFI-PUC-Update.pdf#page=2)
+
+Five synthetic ERCOT projects below the public records total 2,610 MW of nameplate capacity. Weighting
 each project's MW by its evidence score gives 1,645 MW. Open a project to see
 how an example permit, order or queue record contributes to the case.
 
@@ -25,9 +27,9 @@ all fail the gate. The site is allowed to be exact and not allowed to editoriali
 
 No-arg, read-only, offline. `npm run build` produces the visual atlas under
 `dist/` (open `dist/index.html`): the project list, per-project evidence pages,
-and the methodology page. For a terminal-only answer, `npm run report` reads the
-committed ERCOT fixture and ranks projects by the gap in MW — announced nameplate
-minus the score-weighted figure:
+and the methodology page. `npm run report` opens with the dated public records,
+then ranks the synthetic projects by the gap between announced and score-weighted MW.
+Excerpt from the example section:
 
 ```
 $ npm run report

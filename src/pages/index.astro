@@ -2,6 +2,7 @@
 import Base from '../layouts/Base.astro';
 import ConfidenceBadge from '../components/ConfidenceBadge.astro';
 import { loadProjects } from '../lib/load-projects';
+import publicRecords from '../data/public-records.json';
 
 const projects = loadProjects()
   .slice()
@@ -11,7 +12,17 @@ const projects = loadProjects()
   );
 ---
 <Base title="siteatlas — ercot large-load queue">
-  <h1>ercot large-load queue projects</h1>
+  <h1>Texas large loads</h1>
+  <p>Public records reviewed <time datetime={publicRecords.reviewed_on}>{publicRecords.reviewed_on}</time>.</p>
+  {publicRecords.records.map((record) => (
+    <section>
+      <h2>{record.title}</h2>
+      <p>{record.observation}</p>
+      <p>{record.scope}</p>
+      <ul>{record.sources.map((source) => <li><a href={source.url}>{source.label}</a></li>)}</ul>
+    </section>
+  ))}
+  <h2>Synthetic ERCOT project examples</h2>
   <p>
     these five projects are synthetic examples. open a project to inspect the
     evidence behind its score, or select its score to read the methodology.
