@@ -22,6 +22,33 @@ const projects = loadProjects()
       <ul>{record.sources.map((source) => <li><a href={source.url}>{source.label}</a></li>)}</ul>
     </section>
   ))}
+  <section aria-labelledby="customer-heading">
+    <h2 id="customer-heading">Customer evidence by facility group</h2>
+    <p>Compare the share of facilities that had customers for all, part or none of their planned computing capacity. The dates are when developers requested grid service.</p>
+    <label hidden id="group-control">Show
+      <select id="customer-group">
+        <option value="all">All groups</option>
+        <option value="size">By load size</option>
+        <option value="date">By requested service date</option>
+      </select>
+    </label>
+    <div class="scroll-table">
+      <table>
+        <caption>Facilities reporting a known customer, October 2026</caption>
+        <thead><tr><th scope="col">Facility group</th><th scope="col">Respondents</th><th scope="col">All capacity</th><th scope="col">Part</th><th scope="col">None</th></tr></thead>
+        <tbody>
+          {publicRecords.customer_cohorts.map((row) => {
+            const total = row.full + row.partial + row.none;
+            return <tr data-group={row.group}>
+              <th scope="row">{row.label}</th><td>{total}</td>
+              {[row.full, row.partial, row.none].map((n) => <td>{n} ({Math.round(n * 100 / total)}%)</td>)}
+            </tr>;
+          })}
+        </tbody>
+      </table>
+    </div>
+    <p>Of 169 facilities seeking service before 2028, 55 reported customers for all their capacity. In the later group, 49 of 260 did. Each facility appears once in the size comparison and once in the date comparison.</p>
+  </section>
   <h2>Synthetic ERCOT project examples</h2>
   <p>
     these five projects are synthetic examples. open a project to inspect the
@@ -52,3 +79,20 @@ const projects = loadProjects()
     </tbody>
   </table>
 </Base>
+<script>
+  const control = document.querySelector<HTMLLabelElement>('#group-control')!;
+  const select = document.querySelector<HTMLSelectElement>('#customer-group')!;
+  function showGroup() {
+    for (const row of document.querySelectorAll<HTMLTableRowElement>('[data-group]')) {
+      row.hidden = select.value !== 'all' && row.dataset.group !== 'total' && row.dataset.group !== select.value;
+    }
+  }
+  showGroup();
+  control.hidden = false;
+  select.addEventListener('change', showGroup);
+</script>
+<style>
+  .scroll-table { overflow-x: auto; }
+  caption { text-align: left; font-weight: 600; margin-bottom: .4rem; }
+  select { margin-left: .4rem; font: inherit; }
+</style>

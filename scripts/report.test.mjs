@@ -41,6 +41,17 @@ check('fixture totals match the figures the README publishes', () => {
   assert.equal(caddo.uncertain, 403);
 });
 
+check('each customer breakdown reconciles to the statewide responses by status', () => {
+  const { customer_cohorts: cohorts } = JSON.parse(readFileSync(resolve(here, '..', 'src/data/public-records.json'), 'utf8'));
+  const total = cohorts.find(row => row.group === 'total');
+  assert.deepEqual([total.full, total.partial, total.none], [104, 39, 286]);
+  for (const group of ['size', 'date']) {
+    for (const status of ['full', 'partial', 'none']) {
+      assert.equal(cohorts.filter(row => row.group === group).reduce((sum, row) => sum + row[status], 0), total[status]);
+    }
+  }
+});
+
 check('rows are sorted by uncertain MW descending', () => {
   const { rows } = buildReport(projects);
   for (let i = 1; i < rows.length; i++) {

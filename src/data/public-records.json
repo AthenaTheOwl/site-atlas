@@ -1,5 +1,5 @@
 {
-  "reviewed_on": "2026-12-08",
+  "reviewed_on": "2026-12-20",
   "records": [
     {
       "title": "One Childress phase reached Microsoft",
@@ -11,12 +11,20 @@
       ]
     },
     {
-      "title": "177 GW appeared in responses to the statewide survey",
-      "observation": "ERCOT reported on November 5 that 433 of 465 requests received responses. Respondents represented about 177 GW, or 97% of the requested interconnection capacity covered by the survey. ERCOT targeted December 10 for its final report.",
-      "scope": "The 177 GW measures requests represented in the preliminary survey. It supplies neither an in-service total nor a project-level match to Childress.",
+      "title": "Who has a customer for the proposed capacity?",
+      "observation": "ERCOT's December 10 report covers 429 facilities seeking 177.4 GW of grid service. In October, 286 said they had no known end-use customer for their computing capacity. Those facilities requested 107.9 GW.",
+      "scope": "Developers reported whether customers were known. ERCOT did not independently verify the answers. A signed agreement and a meter reading each require separate evidence. The anonymized responses cannot be matched to Childress.",
       "sources": [
-        {"label": "ERCOT's preliminary Community Impact RFI, page 2", "url": "https://www.ercot.com/files/docs/2026/11/05/Community-Impact-RFI-PUC-Update.pdf#page=2"}
+        {"label": "ERCOT survey findings, figure F.1.1", "url": "https://www.ercot.com/files/docs/2026/12/10/ERCOT-Data-Center-State-and-Community-Impact-Report-2026-.pdf#page=122"},
+        {"label": "ERCOT's December 17 explanation of customer status, page 12", "url": "https://www.ercot.com/files/docs/2026/12/17/20261217_Data_Center_State_and_Community_Impact_Report_presentation.pdf#page=12"}
       ]
     }
+  ],
+  "customer_cohorts": [
+    {"group":"total","label":"All respondents","full":104,"partial":39,"none":286},
+    {"group":"size","label":"Large loads","full":84,"partial":22,"none":137},
+    {"group":"size","label":"Medium loads","full":20,"partial":17,"none":149},
+    {"group":"date","label":"Requested service before 2028","full":55,"partial":19,"none":95},
+    {"group":"date","label":"Requested service in 2028 or later","full":49,"partial":20,"none":191}
   ]
 }
