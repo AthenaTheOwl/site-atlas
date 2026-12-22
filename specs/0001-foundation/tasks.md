@@ -1,6 +1,6 @@
-# Tasks — 0001 Foundation
+# Tasks: 0001 Foundation
 
-## PR 1 — Scaffold + voice charter
+## PR 1: Scaffold + voice charter
 
 - [ ] Add `package.json` with Astro + axe-core + cheerio dependencies
 - [ ] Add `astro.config.mjs` with sensible defaults
@@ -12,7 +12,7 @@
   project for build to work
 - [ ] Confirm `npm install && npm run build` succeeds
 
-## PR 2 — Index + project pages
+## PR 2: Index + project pages
 
 - [ ] Add `src/pages/index.astro` rendering the project table
 - [ ] Add `src/pages/projects/[slug].astro` as the per-project template
@@ -21,7 +21,7 @@
 - [ ] Add `src/pages/methodology.astro` with a placeholder explainer
 - [ ] Confirm `npm run check:voice` passes
 
-## PR 3 — RSS + a11y + link gates
+## PR 3: RSS + a11y + link gates
 
 - [ ] Implement the `/rss.xml` generator
 - [ ] Add `scripts/check_links.mjs`

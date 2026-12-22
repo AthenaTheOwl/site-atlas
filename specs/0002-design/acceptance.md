@@ -1,4 +1,4 @@
-# Acceptance — 0002 Design (v0.1)
+# Acceptance: 0002 Design (v0.1)
 
 ## What v0.1 done means
 
@@ -32,9 +32,9 @@ HTML files emitted.
 
 ## Gates the build must pass
 
-- `npm run build` — Astro build exits zero in under 60 seconds on a
+- `npm run build`: Astro build exits zero in under 60 seconds on a
   2024-class laptop (R-ATL-V1-010).
-- `npm run check:voice` — no banned terms; DEC-001 rules 1, 2, 3
+- `npm run check:voice`: no banned terms; DEC-001 rules 1, 2, 3
   all satisfied across every emitted page (R-ATL-V1-009).
 
 ## Manual checks before the PR merges

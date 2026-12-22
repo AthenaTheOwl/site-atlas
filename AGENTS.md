@@ -1,4 +1,4 @@
-# AGENTS.md — site-atlas
+# AGENTS.md: site-atlas
 
 Operating contract for AI agents working in this repo.
 

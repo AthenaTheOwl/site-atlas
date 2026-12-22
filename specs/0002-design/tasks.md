@@ -1,10 +1,10 @@
-# Tasks — 0002 Design (v0.1)
+# Tasks: 0002 Design (v0.1)
 
 Ordered for the next 1–2 PRs. PR 1 lands the scaffold, fixture,
 voice gate, and one placeholder page. PR 2 lands the real pages and
 components.
 
-## PR 1 — scaffold, fixture, voice gate
+## PR 1: scaffold, fixture, voice gate
 
 - [ ] Add `package.json` pinning `astro` and `cheerio`; scripts for
   `dev`, `build`, `check:voice`. Document Node 20+ in `engines`.
@@ -33,7 +33,7 @@ components.
 - [ ] Confirm `npm install && npm run build && npm run check:voice`
   exits zero on a clean clone.
 
-## PR 2 — pages and components
+## PR 2: pages and components
 
 - [ ] Add `src/components/ConfidenceBadge.astro` (color band + link
   to `/methodology/`).

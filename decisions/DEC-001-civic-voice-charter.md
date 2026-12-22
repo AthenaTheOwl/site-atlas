@@ -1,4 +1,4 @@
-# DEC-001 — civic voice charter
+# DEC-001: civic voice charter
 
 The rule lists this document narrates live in
 `decisions/voice-charter.json`. That JSON is the executable source of
@@ -51,4 +51,4 @@ on inspection.
 2. Add or remove a word from the relevant list.
 3. Run `npm run check:voice` locally; fix violations or revert.
 4. Update this markdown if the rule shape changes (not the word
-   list — the JSON is the source of truth for word membership).
+   list, since the JSON is the source of truth for word membership).
