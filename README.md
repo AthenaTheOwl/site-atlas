@@ -11,7 +11,7 @@ how an example permit, order or queue record contributes to the case.
 [grid-silicon](https://github.com/AthenaTheOwl/grid-silicon) scores how real an
 announced data center is and stops there, in a terminal. site-atlas is the front
 door over the same dataset: a static Astro site that gives every announced project
-its own page — the nameplate, the 0-to-100 confidence score, the five sourced
+its own page: the nameplate, the 0-to-100 confidence score, the five sourced
 pieces of evidence behind it, the projected energization year, the citations. The
 first slice is the ERCOT large-load queue.
 
@@ -68,11 +68,11 @@ and serves that output directory, so deploy needs no extra config.
 
 site-atlas is the civic-data face of the energy line. Upstream and across:
 
-- [grid-silicon](https://github.com/AthenaTheOwl/grid-silicon) — the scorer that
+- [grid-silicon](https://github.com/AthenaTheOwl/grid-silicon): the scorer that
   decides how real a project is. This site renders its output.
-- [interconnect-alpha](https://github.com/AthenaTheOwl/interconnect-alpha) — the
+- [interconnect-alpha](https://github.com/AthenaTheOwl/interconnect-alpha): the
   survival model: probability a queued project ever reaches commercial operation.
-- [ratepayer-exposure](https://github.com/AthenaTheOwl/ratepayer-exposure) — what
+- [ratepayer-exposure](https://github.com/AthenaTheOwl/ratepayer-exposure): what
   the same buildout does to one household's power bill.
 
 ## How to run

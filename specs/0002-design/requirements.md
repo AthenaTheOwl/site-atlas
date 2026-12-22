@@ -1,4 +1,4 @@
-# Requirements — 0002 Design (v0.1)
+# Requirements: 0002 Design (v0.1)
 
 v0.1 scope: an Astro static site rendering ERCOT large-load queue
 projects from a synthetic data fixture, with per-project pages, a
@@ -72,9 +72,9 @@ larger is deferred to spec 0003 and noted at the bottom.
 ## Deferred to spec 0003+ (not in v0.1)
 
 - RSS status-change feed (was R-ATL-004).
-- axe-core a11y gate (was R-ATL-009) — voice and build gates ship
+- axe-core a11y gate (was R-ATL-009): voice and build gates ship
   first; a11y is the third PR after pages exist to scan.
-- Broken-link gate (was R-ATL-010) — same reason.
+- Broken-link gate (was R-ATL-010): same reason.
 - Real GridSilicon symlink and the export schema lock.
 - Status history rendering on project pages.
 - Community comment layer.

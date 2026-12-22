@@ -9,19 +9,19 @@ sample project. No real pages yet.
 
 ## Files changed
 
-- `package.json` (new) — Astro plus cheerio plus a small CLI dependency
+- `package.json` (new): Astro plus cheerio plus a small CLI dependency
   for the lint script. No test framework yet; that lands when pages do.
-- `astro.config.mjs` (new) — site URL placeholder, output static.
-- `decisions/DEC-001-civic-voice-charter.md` (new) — the three rules:
+- `astro.config.mjs` (new): site URL placeholder, output static.
+- `decisions/DEC-001-civic-voice-charter.md` (new): the three rules:
   every confidence score has a method link; utility names require an
   action verb within 12 tokens; no emotional intensifiers from a named
   list.
-- `scripts/voice_lint.mjs` (new) — node script that builds the site
+- `scripts/voice_lint.mjs` (new): node script that builds the site
   with `astro build`, walks `dist/`, parses HTML, applies the three
   DEC-001 rules plus the portfolio banned-word list.
-- `src/data/ercot.json` (new) — placeholder with one sample project so
+- `src/data/ercot.json` (new): placeholder with one sample project so
   the build has data to render.
-- `src/pages/placeholder.astro` (new) — a single page that imports the
+- `src/pages/placeholder.astro` (new): a single page that imports the
   sample project and renders its name, just to confirm the build chain
   works.
 

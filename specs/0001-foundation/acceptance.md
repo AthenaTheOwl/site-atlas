@@ -1,4 +1,4 @@
-# Acceptance — 0001 Foundation
+# Acceptance: 0001 Foundation
 
 ## What v0 done means
 
@@ -26,9 +26,9 @@ Expected: zero exit codes; build artifacts under `dist/`.
 
 ## Gates to pass
 
-- `npm run check:voice` — no banned terms, DEC-001 rules satisfied.
-- `npm run check:links` — no broken internal links.
-- `npm run check:a11y` — zero axe-core serious-or-higher violations.
+- `npm run check:voice`: no banned terms, DEC-001 rules satisfied.
+- `npm run check:links`: no broken internal links.
+- `npm run check:a11y`: zero axe-core serious-or-higher violations.
 - Build under 60 seconds (R-ATL-011).
 
 ## Out of scope for acceptance
