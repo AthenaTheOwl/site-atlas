@@ -1,5 +1,5 @@
 {
-  "reviewed_on": "2026-12-20",
+  "reviewed_on": "2026-12-25",
   "records": [
     {
       "title": "One Childress phase reached Microsoft",
@@ -8,6 +8,15 @@
       "sources": [
         {"label": "IREN's August handover and phase sizes", "url": "https://www.sec.gov/Archives/edgar/data/1878848/000114036126032638/ef20080141_ex99-1.htm"},
         {"label": "IREN's November construction update", "url": "https://www.sec.gov/Archives/edgar/data/1878848/000187884826000065/irenreportsq1-fy27result.htm"}
+      ]
+    },
+    {
+      "title": "How much of Childress has a settled place in the grid study?",
+      "observation": "IREN said on December 18 that 600 MW at Childress is classed as base load in ERCOT's Batch Zero study. Its grid connection agreement covers 750 MW. The other 150 MW was left out over what IREN calls an administrative matter, and the company is asking for it to be added. The same day, ERCOT said it would again process energization requests from verified base-load projects.",
+      "scope": "The 600 MW is IREN's account of its own classification. ERCOT still has to approve each energization or increase in demand. Grid capacity and the 200 MW of IT capacity above measure different things.",
+      "sources": [
+        {"label": "IREN's December 18 release", "url": "https://iren.gcs-web.com/news-releases/news-release-details/iren-confirms-32gw-texas-projects-included-ercot-batch-zero-base"},
+        {"label": "ERCOT market notice, December 18, section 1", "url": "https://www.ercot.com/services/comm/mkt_notices/M-E121826-01"}
       ]
     },
     {
