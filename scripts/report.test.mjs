@@ -52,6 +52,13 @@ check('each customer breakdown reconciles to the statewide responses by status',
   }
 });
 
+check('the Childress grid record keeps base load apart from the full agreement', () => {
+  const { records } = JSON.parse(readFileSync(resolve(here, '..', 'src/data/public-records.json'), 'utf8'));
+  const grid = records.find((r) => r.title.includes('grid study'));
+  assert.match(grid.observation, /600 MW .* 750 MW.* 150 MW/s);
+  assert.ok(grid.sources.some(({ url }) => url.includes('M-E121826-01')));
+});
+
 check('rows are sorted by uncertain MW descending', () => {
   const { rows } = buildReport(projects);
   for (let i = 1; i < rows.length; i++) {
